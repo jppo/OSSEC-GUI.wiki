@@ -1,3 +1,4 @@
 ### Welcome to the OSSEC-GUI wiki!
 All comment and suggestions are welcome.
-The project is in its final rush, some improvements are being done in user management, an "install from scratch" test has be done in brand new virtual machines (Debian Stretch for the "server" and for the "agent").
+The project is in its final state, a test "install from scratch" with OSSEC V3.0 stable has be done with success in brand new virtual machines (Debian Stretch for the "server" and for the "agent").
+The soft is released as version V3.0.
